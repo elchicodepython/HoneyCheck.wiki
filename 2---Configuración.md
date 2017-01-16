@@ -47,8 +47,8 @@ El parámetro timeout indica cada cuanto tiempo deberemos hacer las comprobacion
     [br0]
     fail_test = script.Script.exec
     pass_test = script.Script.exec
-    fail_test_script_path = /opt/honeycheck/demo/fail.sh
-    pass_test_script_path = /opt/honeycheck/demo/pass.sh
+    fail_test_script_path = scripts/zenity_fail.sh
+    pass_test_script_path = scripts/zenity_pass.sh
     timeout = 5
 
 
