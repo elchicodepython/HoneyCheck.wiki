@@ -57,22 +57,3 @@ La siguiente configuración indica:
 En la interfaz br0 manda un DHCP Discovery para ejecutar un chequeo cada 5 segundos. Cuando pasen los 5 segundos anota las ofertas DHCP Offer recibidas y si son más de una ejecuta el script situado en /opt/honeycheck/demo/fail.sh
 
 Si has detectado un Rogue DHCP y ahora parece que ya solo hay un servidor DHCP en la red.  Ejecuta el script situado en /opt/honeycheck/demo/pass.sh
-
-Si deseamos llamar a varios objetos de control en lugar uno único. Podemos especificarlos separados, mediante comas.
-
-Ejemplo de configuración:
-
-
-    [br0]
-    fail_test = script.Script.exec, mail.Agent.send_mail
-    pass_test = script.Script.exec
-    whitelist = 192.168.1.1
-    fail_test_script_path = /opt/honeycheck/demo/fail.sh
-
-    fail_test_mail_username = miusuario@dominio.com
-    fail_test_mail_password = password
-    fail_test_mail_subject = ROGUE DHCP ENCONTRADO
-    fail_test_mail_smtp_server = smtp.dominio.com
-
-    pass_test_script_path = /opt/honeycheck/demo/pass.sh
-    timeout = 5
