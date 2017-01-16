@@ -42,7 +42,6 @@ En este caso el método exec del objeto de control script.Script requiere del pa
     fail_test_script_path = /opt/honeycheck/demo/fail.sh
     pass_test_script_path = /opt/honeycheck/demo/pass.sh
 
-
 El parámetro timeout indica cada cuanto tiempo deberemos hacer las comprobaciones en segundos. Si no lo especificamos por defecto es igual a 20.
 
     [br0]
@@ -59,3 +58,19 @@ En la interfaz br0 manda un DHCP Discovery para ejecutar un chequeo cada 5 segun
 
 Si has detectado un Rogue DHCP y ahora parece que ya solo hay un servidor DHCP en la red.  Ejecuta el script situado en /opt/honeycheck/demo/pass.sh
 
+Si deseamos llamar a varios objetos de control en lugar uno único. Podemos especificarlos separados, mediante comas.
+
+Ejemplo de configuración:
+    [br0]
+    fail_test = script.Script.exec, mail.Agent.send_mail
+    pass_test = script.Script.exec
+    whitelist = 192.168.1.1
+    fail_test_script_path = /opt/honeycheck/demo/fail.sh
+
+    fail_test_mail_username = miusuario@dominio.com
+    fail_test_mail_password = password
+    fail_test_mail_subject = ROGUE DHCP ENCONTRADO
+    fail_test_mail_smtp_server = smtp.dominio.com
+
+    pass_test_script_path = /opt/honeycheck/demo/pass.sh
+    timeout = 5
