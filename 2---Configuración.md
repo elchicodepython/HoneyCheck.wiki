@@ -39,17 +39,17 @@ En este caso el método exec del objeto de control script.Script requiere del pa
     [br0]
     fail_test = script.Script.exec
     pass_test = script.Script.exec
-    fail_test_script_path = /opt/honeycheck/demo/fail.sh
-    pass_test_script_path = /opt/honeycheck/demo/pass.sh
+    fail_test_script_path = scripts/zenity_fail.sh
+    pass_test_script_path = scripts/zenity_pass.sh
 
-El parámetro timeout indica cada cuanto tiempo deberemos hacer las comprobaciones en segundos. Si no lo especificamos por defecto es igual a 20.
+El parámetro discover_timeout indica cada cuanto tiempo deberemos hacer las comprobaciones en segundos. Si no lo especificamos por defecto es igual a 20.
 
     [br0]
     fail_test = script.Script.exec
     pass_test = script.Script.exec
     fail_test_script_path = scripts/zenity_fail.sh
     pass_test_script_path = scripts/zenity_pass.sh
-    timeout = 5
+    discover_timeout = 5
 
 
 La siguiente configuración indica: 
