@@ -61,6 +61,8 @@ Si has detectado un Rogue DHCP y ahora parece que ya solo hay un servidor DHCP e
 Si deseamos llamar a varios objetos de control en lugar uno único. Podemos especificarlos separados, mediante comas.
 
 Ejemplo de configuración:
+
+
     [br0]
     fail_test = script.Script.exec, mail.Agent.send_mail
     pass_test = script.Script.exec
