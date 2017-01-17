@@ -1,6 +1,6 @@
 Una vez hayamos instalado HoneyCheck habrá llegado el momento de configurarlo.
 
-Honeycheck utiliza un fichero de configuración ubicado en /etc/honeycheck/config.cnf
+Honeycheck utiliza un fichero de configuración config.conf
 
 El fichero tiene la siguiente estructura:
 
@@ -54,6 +54,6 @@ El parámetro discover_timeout indica cada cuanto tiempo deberemos hacer las com
 
 La siguiente configuración indica: 
 
-En la interfaz br0 manda un DHCP Discovery para ejecutar un chequeo cada 5 segundos. Cuando pasen los 5 segundos anota las ofertas DHCP Offer recibidas y si son más de una ejecuta el script situado en /opt/honeycheck/demo/fail.sh
+En la interfaz br0 manda un DHCP Discovery para ejecutar un chequeo cada 5 segundos. Cuando pasen los 5 segundos anota las ofertas DHCP Offer recibidas y si son más de una ejecuta el script situado en scripts/zenity_fail.sh
 
-Si has detectado un Rogue DHCP y ahora parece que ya solo hay un servidor DHCP en la red.  Ejecuta el script situado en /opt/honeycheck/demo/pass.sh
+Si has detectado un Rogue DHCP y ahora parece que ya solo hay un servidor DHCP en la red.  Ejecuta el script situado en  scripts/zenity_pass.sh
