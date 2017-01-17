@@ -15,6 +15,12 @@ Ejemplo de configuración:
 
     ...
     fail_test = Script.script.exec
-    fail_test_script_path = /opt/honeycheck/scripts/zenity_print_fail.py
+    fail_test_script_path = /opt/honeycheck/scripts/zenity_print_fail.sh
     ...
 
+Por defecto HoneyCheck incorpora una serie de Scripts ubicados en la carpeta scripts.
+
+Los Scripts incorporados son:
+
+    zenity_print_fail.sh -> Utilizando la utilidad Zenity lanza una ventana indicando los servidores DHCP encontrados.
+    zenity_prink_pass.sh -> Utilizando la utilidad Zenity lanza una ventana indicando que todo parece correcto.
